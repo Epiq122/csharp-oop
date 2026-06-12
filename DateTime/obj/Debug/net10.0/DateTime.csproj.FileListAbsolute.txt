@@ -1,0 +1,15 @@
+/Users/rob/Desktop/c#/OOP/DateTime/bin/Debug/net10.0/DateTime
+/Users/rob/Desktop/c#/OOP/DateTime/bin/Debug/net10.0/DateTime.deps.json
+/Users/rob/Desktop/c#/OOP/DateTime/bin/Debug/net10.0/DateTime.runtimeconfig.json
+/Users/rob/Desktop/c#/OOP/DateTime/bin/Debug/net10.0/DateTime.dll
+/Users/rob/Desktop/c#/OOP/DateTime/bin/Debug/net10.0/DateTime.pdb
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.AssemblyInfoInputs.cache
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.AssemblyInfo.cs
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.csproj.CoreCompileInputs.cache
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.sourcelink.json
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.dll
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/refint/DateTime.dll
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.pdb
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/DateTime.genruntimeconfig.cache
+/Users/rob/Desktop/c#/OOP/DateTime/obj/Debug/net10.0/ref/DateTime.dll
