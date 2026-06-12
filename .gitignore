@@ -77,3 +77,70 @@ fabric.properties
 # Android studio 3.1+ serialized cache file
 .idea/caches/build_file_checksums.ser
 
+### .NET / C#
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio / Rider user files
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+
+# Test and coverage outputs
+[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# Rider / ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Dotnet tools and generated artifacts
+artifacts/
+BenchmarkDotNet.Artifacts/
+
+# OS-generated
+.DS_Store
+
+# Common temp/log files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Common editor noise
+*.swp
+*.swo
+.vscode/
+
+# Local environment files
+.env
+.env.*
+*.local
+
+# NuGet/cache metadata
+.nuget/
+*.nuget.props
+*.nuget.targets
